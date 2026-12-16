@@ -7,6 +7,10 @@
 
 ### Technical / Other changes
 -->
+## 2026-12-16 include-portal-ui v1.31.0
+### Features:
+- [SJIP-1619](https://d3b.atlassian.net/browse/SJIP-1619) Feature: [Data Exploration] File authorization lock and Analyze in Cavatica now reflect the user's own authorizations
+
 ## 2026-11-11 include-portal-ui v1.30.0
 ### Features:
 - [SJIP-1560](https://d3b.atlassian.net/browse/SJIP-1560) Feature: [Dashboard] Replace Authorized Studies widget to use Cavatica API for dbGaP access IDs
